@@ -39,13 +39,16 @@ An Arabic RTL Android accounting learning/entertainment app by Ahmed Ezzat Ahmed
    ```bash
    ./gradlew assembleDebug
    ```
-   ملاحظة: ملف `gradle/wrapper/gradle-wrapper.jar` غير مضمّن في هذه النسخة؛ Android Studio سيولّده عند فتح المشروع، أو شغّل `gradle wrapper` مرة واحدة.
-   Note: `gradle-wrapper.jar` is not included in this copy; Android Studio generates it on open, or run `gradle wrapper` once.
+   ملاحظة: ملفات الـGradle Wrapper التنفيذية (`gradlew` و`gradlew.bat` و`gradle/wrapper/gradle-wrapper.jar`) غير مضمّنة في هذه النسخة، فأمر `./gradlew` لن يعمل قبل توليدها. افتح المشروع في Android Studio ودعه يزامن/يولّد الـWrapper، أو شغّل `gradle wrapper` مرة واحدة لو Gradle مثبّت عندك، ثم ارفع الملفات المولّدة للمستودع.
+   Note: the Gradle Wrapper executables (`gradlew`, `gradlew.bat`, `gradle/wrapper/gradle-wrapper.jar`) are not included in this copy, so `./gradlew` will not run until they are generated. Open the project in Android Studio and let it sync/generate the wrapper, or run `gradle wrapper` once if Gradle is installed, then commit the generated files.
 3. الـAPK التجريبي يظهر في `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## ملاحظة صادقة / Honest note
 
 هذا تطبيق بورتفوليو وتعلّم (portfolio/learning app) لعرض أفكار تعليم محاسبي تفاعلي، وليس نظامًا محاسبيًا للإنتاج ولا بديلًا عن مراجعة محاسب. الأسئلة والحاسبات مبسطة للتعليم.
+
+الحالة الحالية: كود المصدر مكتمل (واجهة + أسئلة + حاسبات + اختبارات وحدة لمنطق الحسابات)، لكن لم يُبنَ APK ولم يُشغَّل التطبيق على جهاز بعد؛ أول بناء وتشغيل ولقطات شاشة ما زالت خطوة قادمة في Android Studio.
+Current status: the source code is complete (UI + questions + calculators + unit tests for the calculation logic), but no APK has been built and the app has not been run on a device yet; first build, run, and screenshots are still upcoming in Android Studio.
 
 - Portfolio: https://ahmedezzat72.github.io/
 - LinkedIn: https://www.linkedin.com/in/ahmedezzat72/
